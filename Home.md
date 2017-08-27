@@ -14,3 +14,6 @@
 - [Auswertiges Amt: Türkei](http://www.auswaertiges-amt.de/DE/Laenderinformationen/00-SiHi/Nodes/TuerkeiSicherheit_node.html)
 - [Auswertiges Amt: Iran](http://www.auswaertiges-amt.de/DE/Laenderinformationen/00-SiHi/Nodes/IranSicherheit_node.html)
 - [Auswertiges Amt: Pakistan](https://www.auswaertiges-amt.de/DE/Laenderinformationen/00-SiHi/PakistanSicherheit.html)
+
+### Benötigte Dokumente
+- [Carnet de Passages](https://www.adac.de/reise_freizeit/ratgeber_reisen/fahrzeug_reisen/carnet_de_passage/default.aspx)
