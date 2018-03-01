@@ -18,3 +18,4 @@
 
 ### Benötigte Dokumente
 - [Carnet de Passages](https://www.adac.de/reise_freizeit/ratgeber_reisen/fahrzeug_reisen/carnet_de_passage/default.aspx) für Iran, Pakistan und Indien
+- [blog post über Autoversicherungen in verschiedenen Ländern](http://www.plugmeinproject.com/insure-road-trip/)
